@@ -1,52 +1,28 @@
-# Next.js Portfolio (MERN + NextAuth)
+This is my personal portfolio site built with Next.js 14, MongoDB, Tailwind CSS, and NextAuth.
+It’s a full-stack app where I can showcase projects, manage them with a simple admin panel, and keep everything backed by a real database.
 
-A minimal full-stack portfolio with Next.js 14 (App Router), MongoDB (Mongoose), Tailwind, and NextAuth GitHub login. Includes CRUD for Projects and an Admin UI.
 
-## Quick Start
-1. **Clone & Install**
-   ```bash
-   git clone <this-repo> nextjs-portfolio && cd nextjs-portfolio
-   npm i
-   ```
-2. **Run MongoDB**
-   ```bash
-   docker compose up -d
-   ```
-3. **Env**
-   ```bash
-   cp .env.example .env.local
-   # fill MONGODB_URI, NEXTAUTH_SECRET, GITHUB_ID/SECRET
-   ```
-4. **Dev**
-   ```bash
-   npm run dev
-   ```
-5. Go to http://localhost:3000
+What it does
 
-## Admin Access
-- Open `/admin` and sign in with GitHub.
-- Optionally restrict admins by GitHub username via `ADMIN_GITHUB_LOGINS`.
+Displays featured projects on the homepage.
+Shows all projects on a dedicated /projects page.
+Includes an admin dashboard at /admin where I can add, edit, or delete projects.
+Secure login with GitHub authentication (only I can sign in).
 
-## API
-- `GET /api/projects` → list
-- `POST /api/projects` → create
-- `GET /api/projects/:id` → read
-- `PUT /api/projects/:id` → update
-- `DELETE /api/projects/:id` → delete
+framework/tech used
+Next.js 14/ MongoDB + Mongoose/ Tailwind CSS/ NextAuth/ Docker Compose
 
-## Model
-```ts
-{
-  slug: string; // unique
-  title: string;
-  description: string;
-  tags?: string[];
-  repoUrl?: string;
-  demoUrl?: string;
-  featured?: boolean;
-}
-```
+HOW TO USE IT
+in bash:
+git clone https://github.com/<your-username>/nextjs-portfolio.git
+cd nextjs-portfolio
 
-## Deploy Notes
-- Set environment variables on your host (Vercel, Render, etc.).
-- Consider a separate MongoDB Atlas cluster for production.
+# Install dependencies
+npm install
+
+# Run MongoDB and set ups
+docker compose up -d
+cp .env.example .env.local
+npm run dev
+
+Then you should open http://localhost:3000/ with admin access :)
