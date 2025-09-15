@@ -7,7 +7,7 @@ export default function Navbar() {
   return (
     <header className="border-b border-slate-800/60">
       <nav className="container py-4 flex items-center justify-between">
-        <Link href="/" className="font-semibold text-lg">Joy.dev</Link>
+        <Link href="/" className="font-semibold text-lg">Haobo.dev</Link>
         <div className="flex items-center gap-4 text-slate-300">
           <Link href="/projects">Projects</Link>
           {session ? <Link href="/admin">Admin</Link> : null}
